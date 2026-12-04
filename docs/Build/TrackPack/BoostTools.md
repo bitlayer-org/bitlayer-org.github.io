@@ -22,7 +22,7 @@ Leverage the suite of tools within the Bitlayer ecosystem to maximize your poten
 |Data|[GeckoTerminal](https://www.geckoterminal.com/)|GeckoTerminal provides real-time statistics and price analysis across multiple blockchains and decentralized exchanges. |
 |Data|[Dune](https://dune.com/discover/content/trending)|Dune Analytics is a site that lets anyone publish and access crypto dashboards driven by blockchain data. |
 |Data|[DEXTools](https://www.dextools.io/app/en/bitlayer/hot-pairs)|DEXTools is a trading app designed to provide DeFi market information to users of decentralized exchanges.|
-|Data|[CoinStats API](https://coinstats.app/api?utm_source=bitlayer&utm_medium=ecosystem_listing)|REST API for Bitlayer wallet balances (connection ID `bitlayer-wallet`), plus crypto prices and market data from 200+ exchanges. The free plan includes 20,000 credits per month.|
+|Data|[CoinStats API](https://coinstats.app/api?utm_source=bitlayer&utm_medium=ecosystem_listing)|REST API for Bitlayer wallet balances and DeFi positions (connection ID `bitlayer-wallet`), plus crypto prices and market data from 200+ exchanges. The free plan includes 20,000 credits per month.|
 |Wallet|[MetaMask](https://metamask.io/)|MetaMask is the world's most popular non-custodial digital wallet and Web3 gateway.|
 |Wallet|[OKX Wallet](https://www.okx.com/web3)|OKX Web3 Wallet.|
 |Wallet|[Bitget Wallet](https://web3.bitget.com/)|Bitget Wallet is a decentralized multi-chain crypto wallet dedicated to providing safe and convenient one-stop digital asset management services to users around the world.|
